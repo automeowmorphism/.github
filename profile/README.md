@@ -14,13 +14,13 @@ This organization is an experiment in using AI to find, solve and formalize open
 
 **Problem** ([Scott Garrabrant, 2017](https://www.alignmentforum.org/posts/5bd75cc58225bf06703753a9/formal-open-problem-in-decision-theory)): Is there a topological space X, in some convenient category, with a continuous surjection from X onto the space of continuous functions X → [0,1]?
 
-**Answer:** Yes, for topological spaces with the compact-open topology on the functions. If the function space must be an exponential object, as in a convenient category, we have an example only under the continuum hypothesis.
+**Answer:** Yes, for topological spaces with the compact-open topology on the functions. If the function space must also be an exponential object in the category of all topological spaces, we have an example only under the continuum hypothesis. We don't claim an example in a particular convenient category.
 
 ## Autoformalizations
 
 ### [Gersten's conjecture](https://github.com/automeowmorphism/baumslag-solitar-free-one-relator-groups-are-hyperbolic-lean) (group theory)
 
-**Problem** (S. M. Gersten, 1992): If a one-relator group contains no Baumslag–Solitar subgroup BS(m, n) with m and n nonzero, is it hyperbolic?
+**Problem** (S. M. Gersten, 1992): If a finitely generated one-relator group contains no Baumslag–Solitar subgroup BS(m, n) with m and n nonzero, is it hyperbolic?
 
 **Answer:** Yes, by a [preprint of OpenAI](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Baumslag-Solitar-free-one-relator-groups-are-hyperbolic-September-25-2026). Our repo proves its main theorem in Lean, but not always by the same steps.
 
