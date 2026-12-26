@@ -22,6 +22,12 @@ Lean checks the whole proof of the answer, and nothing is assumed beyond the que
 
 **Answer:** Yes, in the form with a map h that the post offers as an alternative. There is a space X with a continuous h : X × X → [0,1] such that every continuous function X → [0,1] is h(x, ·) for some x.
 
+### [Solomonoff prediction on random sequences](https://github.com/automeowmorphism/no-universal-semimeasure-converges-on-all-random-sequences) (AI safety, open problem)
+
+**Problem** ([Tor Lattimore and Marcus Hutter, 2015](https://doi.org/10.1016/j.tcs.2014.12.004), Open Question 1): Is there a universal lower semicomputable semimeasure, not a mixture, whose predictions converge to 1/2 on every sequence of bits that is Martin-Löf random for the uniform measure?
+
+**Answer:** No. For every universal lower semicomputable semimeasure M there is a Martin-Löf random sequence on which the probability that M, without normalization, gives to the next bit does not converge to 1/2. Universal semimeasures are the ideal predictors of Solomonoff's theory of induction. Lattimore and Hutter had proved this for mixtures.
+
 ## Proved in Lean, assuming a known theorem that has its own Lean proof
 
 Lean checks our proof, but takes for granted a published theorem that others have proved in Lean. Each entry names the theorem and links that proof.
