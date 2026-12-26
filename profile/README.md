@@ -22,9 +22,9 @@ Lean checks the whole proof of the answer, and nothing is assumed beyond the que
 
 **Answer:** Yes, in the form with a map h that the post offers as an alternative. There is a space X with a continuous h : X × X → [0,1] such that every continuous function X → [0,1] is h(x, ·) for some x.
 
-## Proved in Lean, assuming a known theorem
+## Proved in Lean, assuming a known theorem that has its own Lean proof
 
-Lean checks our proof, but takes a published theorem for granted. Each entry names the theorem.
+Lean checks our proof, but takes for granted a published theorem that others have proved in Lean. Each entry names the theorem and links that proof.
 
 ### [Kourovka Notebook 6.32](https://github.com/automeowmorphism/kourovka-6-32-closed-normal-subgroups) (group theory, open problem)
 
