@@ -1,6 +1,6 @@
 # AI math experiments
 
-**These are experiments with AI. The proofs and papers are written by AI models. The Lean statements are audited by AI, and the author does not claim to have checked each of them carefully.** We use AI to find, solve and formalize open problems, and to autoformalize proofs by others. It's more for learning to use AI than anything else! 
+**These are experiments with AI. The proofs and papers are written by AI models. The Lean statements are audited by AI, and the author does not claim to have checked each carefully.** We use AI to find, solve and formalize open problems, and to autoformalize proofs by others. It's more for learning to use AI than anything else! 
 
 The main results have been checked in Lean, in some cases assuming known theorems, and each repo says which. They have not been peer reviewed, and we may have missed earlier work. If you're working on one of these problems, or spot an error, please open an issue.
 
