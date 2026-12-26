@@ -4,7 +4,7 @@ This organization is an experiment in using AI to find, solve and formalize open
 
 ## Open problems
 
-### Kourovka Notebook 6.32 (group theory)
+### [Kourovka Notebook 6.32](https://github.com/automeowmorphism/kourovka-6-32-closed-normal-subgroups) (group theory)
 
 **Problem** (O. V. Mel'nikov, [Kourovka Notebook](https://arxiv.org/abs/1401.0300)): Is every normal subgroup of the free profinite group of countable rank isomorphic to a normal subgroup of the one of rank n, for each finite n > 1?
 
