@@ -2,6 +2,8 @@
 
 **These are experiments with AI. The proofs and papers are written by AI models. The Lean statements are audited by AI, and the author does not claim to have checked each carefully.** We use AI to find, solve and formalize open problems, and to autoformalize proofs by others. It's more for learning to use AI than anything else! 
 
+**Setup:** one Claude Max 20x subscription, one ChatGPT Pro subscription, and a rented server with 12 virtual cores, 32 GB of memory and no GPU.
+
 The main results have been checked in Lean, in some cases assuming known theorems, and each repo says which. They have not been peer reviewed, and we may have missed earlier work. If you're working on one of these problems, or spot an error, please open an issue.
 
 Each name links to the repository, which has the full statement, the credits and the proof.
